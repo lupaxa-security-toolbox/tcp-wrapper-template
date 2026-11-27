@@ -27,6 +27,7 @@ classifiers = [
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
   "Topic :: Security",
   "Topic :: System :: Networking",
   "Topic :: System :: Systems Administration",
@@ -73,7 +74,7 @@ only-include = ["src/template.py"]
 "src" = ""
 
 [tool.ruff]
-line-length = 100
+line-length = 200
 target-version = "py313"
 
 [tool.ruff.lint]
